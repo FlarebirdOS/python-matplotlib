@@ -1,6 +1,6 @@
 pkgname=python-matplotlib
-pkgver=3.10.6
-pkgrel=1
+pkgver=3.10.7
+pkgrel=2
 _mpl_images_ver=3.10.3
 _mpl_images_ftver=2.13.1
 pkgdesc="A python plotting library, making publication quality plots"
@@ -36,7 +36,7 @@ makedepends=(
 source=(git+ssh://git@github.com/matplotlib/matplotlib.git#tag=v${pkgver}
         https://github.com/QuLogic/mpl-images/archive/v${_mpl_images_ver}-with-freetype-${_mpl_images_ftver}/mpl-images-${_mpl_images_ver}-with-freetype-${_mpl_images_ftver}.tar.gz
         freetype.patch)
-sha256sums=(094a03efa058b633605d59128f06af25b2b33fd657c76a474dab42f6d6d474ef
+sha256sums=(5d99766449afea56a80e4c1df676fbbd2d3e9b27a184130e12677eba961c6cb9
     780a47ca5032dace4323475418b3573a953c8b75c351d3a00becdaf72dc626b6
     cbb3bd3ef8030c47454b97d0b63944f58636dd098f90146fe20b5172539c2154)
 
